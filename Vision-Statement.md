@@ -1,0 +1,1 @@
+‘KU Lend’ is a website that allows staff and students who want to borrow a device that they need to use for education from  Kasetsart University. This website would reduce the process of borrowing and the staff can prepare the device before the borrowing date.
