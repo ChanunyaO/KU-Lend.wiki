@@ -1,6 +1,3 @@
-# KU-Lend
-## Code Review Script
-
 ### Purpose
 * To improve code quality and detect bugs.
 * To improve readability of the program.
