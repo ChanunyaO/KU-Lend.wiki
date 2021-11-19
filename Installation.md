@@ -1,24 +1,24 @@
-### 1. Clone Project
+## 1. Clone Project
 ```
 git clone https://github.com/ChanunyaO/KU-Lend.git
 ```
-### 2. Install the required module
-#### Upgrade pip to the lastest version
+## 2. Install the required module
+### Upgrade pip to the lastest version
 ```
 python -m pip install --upgrade pip
 ```
-#### Install python module
+### Install python module
 ```
 pip install -r requirements.txt
 ```
-### 3. Update .env file
+## 3. Update .env file
 Create a new file `.env` and copy the content of `.env.template`. Add django Secret key and Email Password to your `.env` file.
-### 4. Migrate the installed app
+## 4. Migrate the installed app
 ```
 python manage.py makemigrations
 python manage.py migrate
 ```
-### 5. Load Data
+## 5. Load Data
 Load site data
 ```
 python manage.py loaddata ku_lend/fixtures/site.json
@@ -31,7 +31,7 @@ Load item data
 ```
 python manage.py loaddata ku_lend/fixtures/item.json
 ```
-### 6. Running the Web Application
+## 6. Running the Web Application
 ```
 python manage.py runserver
 ```
